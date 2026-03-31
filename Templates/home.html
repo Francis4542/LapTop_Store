@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Laptop List</h2>
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Purchase Date</th>
+    </tr>
+
+    {% for laptop in laptops %}
+    <tr>
+        <td>
+            <a href="/laptop/{{ laptop.Id }}">
+                {{ laptop.Name }}
+            </a>
+        </td>
+        <td>₹{{ laptop.Price }}</td>
+        <td>{{ laptop.Purchase_date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>

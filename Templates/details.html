@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h2>Laptop Details</h2>
+
+<p><b>Name:</b> {{ laptop.Name }}</p>
+<p><b>Price:</b> ₹{{ laptop.Price }}</p>
+<p><b>Purchase Date:</b> {{ laptop.Purchase_date }}</p>
+
+<br>
+
+<button>Save</button>
+<button class="cancel-btn">Cancel</button>
+
+</body>
+</html>
